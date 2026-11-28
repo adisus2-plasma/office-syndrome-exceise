@@ -11,7 +11,7 @@ const videos = [
   {
     id: 1,
     title: "Chin Tuck",
-    src: "/videos/neck-1.mp4",
+    src: "https://res.cloudinary.com/anh7s6gi/video/upload/v1795868144/chin_tuck.mp4",
     frame: "Group 19.png",
     thaiTitle: "ท่าบริหารคอ (Chin Tuck)",
     benefits: [
@@ -22,7 +22,7 @@ const videos = [
   {
     id: 2,
     title: "Shoulder Shrugs",
-    src: "https://res.cloudinary.com/anh7s6gi/video/upload/v1792318838/10sec_720p.mp4",
+    src: "https://res.cloudinary.com/anh7s6gi/video/upload/v1795868143/shoulder_shrugs.mp4",
     frame: "Group 18.png",
     thaiTitle: "ท่ายกไหล่ (Shoulder Shrugs)",
     benefits: [
@@ -33,7 +33,7 @@ const videos = [
   {
     id: 3,
     title: "Back Scratch Test",
-    src: "/videos/neck-3.mp4",
+    src: "https://res.cloudinary.com/anh7s6gi/video/upload/v1795868146/back_scratch_test.mp4",
     frame: "Group 19.png",
     thaiTitle: "ท่าแตะมือด้านหลัง (Back Scratch Test)",
     benefits: [

@@ -11,7 +11,7 @@ const videos = [
   {
     id: 1,
     title: "Side Stretch",
-    src: "/videos/back-1.mp4",
+    src: "https://res.cloudinary.com/anh7s6gi/video/upload/v1795868145/side_stretch.mp4",
     frame: "Group 19.png",
     thaiTitle: "ท่ายืดเหยียดกล้ามเนื้อด้านข้างลำตัว\n(Side Stretch)",
     benefits: [
@@ -23,7 +23,7 @@ const videos = [
   {
     id: 2,
     title: "Standing Back Extension",
-    src: "/videos/back-2.mp4",
+    src: "https://res.cloudinary.com/anh7s6gi/video/upload/v1795868146/standing_back_extension.mp4",
     frame: "Group 18.png",
     thaiTitle: "ท่ายืนดัดหลัง\n(Standing Back Extension)",
     benefits: [

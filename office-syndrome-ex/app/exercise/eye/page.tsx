@@ -8,8 +8,8 @@ import styles from "./page.module.css";
 import titleArtwork from "../../../public/photos/bg&text menu bar/Group 27.png";
 
 const videos = [
-  { id: 1, title: "Six direction Eye movement", src: "/videos/eye-1.mp4", frame: "Group 19.png" },
-  { id: 2, title: "Eye Tracking Exercise", src: "/videos/eye-2.mp4", frame: "Group 18.png" },
+  { id: 1, title: "Six direction Eye movement", src: "https://res.cloudinary.com/anh7s6gi/video/upload/v1795868145/six_directions_eye_movement.mp4", frame: "Group 19.png" },
+  { id: 2, title: "Eye Tracking Exercise", src: "https://res.cloudinary.com/anh7s6gi/video/upload/v1795868144/eye_tracking_exercises.mp4", frame: "Group 18.png" },
 ];
 
 function ExerciseVideo({ video }: { video: (typeof videos)[number] }) {

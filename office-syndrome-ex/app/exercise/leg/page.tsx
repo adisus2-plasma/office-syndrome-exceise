@@ -11,7 +11,7 @@ const videos = [
   {
     id: 1,
     title: "Quadriceps Muscle Stretch Standing",
-    src: "/videos/leg-1.mp4",
+    src: "https://res.cloudinary.com/anh7s6gi/video/upload/v1795868146/Quadriceps_muscle_stretch_standing.mp4",
     frame: "Group 19.png",
     thaiTitle: "ท่ายืดต้นขาด้านหน้าในท่ายืน\n(Quadriceps Muscle Stretch)",
     benefits: [
@@ -21,7 +21,7 @@ const videos = [
   {
     id: 2,
     title: "Ankle Pumps",
-    src: "/videos/leg-2.mp4",
+    src: "https://res.cloudinary.com/anh7s6gi/video/upload/v1795868146/ankle_pumps.mp4",
     frame: "Group 18.png",
     thaiTitle: "ท่ากระดกปลายเท้า ขึ้น-ลง\n(Ankle Pumps)",
     benefits: [

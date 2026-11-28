@@ -11,7 +11,7 @@ const videos = [
   {
     id: 1,
     title: "Shoulder Extension Stretch",
-    src: "/videos/arm-1.mp4",
+    src: "https://res.cloudinary.com/anh7s6gi/video/upload/v1795868144/shoulder_extension_stretch.mp4",
     frame: "Group 19.png",
     thaiTitle: "ท่ายืดไหล่ และต้นแขน\n(Shoulder Extension Stretch)",
     benefits: [
@@ -23,7 +23,7 @@ const videos = [
   {
     id: 2,
     title: "Wrist Flexor Extension Stretch",
-    src: "/videos/arm-2.mp4",
+    src: "https://res.cloudinary.com/anh7s6gi/video/upload/v1795868143/wrist_flexor_extension_stretch.mp4",
     frame: "Group 18.png",
     thaiTitle: "ท่ายืดปลายแขนและข้อมือ\n(Wrist Flexor Extension Stretch)",
     benefits: [
